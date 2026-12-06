@@ -10,3 +10,5 @@ artifacts/
 dist/
 bin/
 obj/
+mac/.build/
+mac/build/

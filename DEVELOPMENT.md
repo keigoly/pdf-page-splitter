@@ -2,8 +2,11 @@
 
 ## 1. このリポジトリの役割
 
-Windows 用のアプリ「PDF ページ分割」(PdfPageSplitter.exe)。PDF を 1 ページずつ別の PDF に分けて保存する。
+アプリ「PDF ページ分割」。PDF を 1 ページずつ別の PDF に分けて保存する。
 ファイルを外部へ送らずに、PC の中だけで処理する。使い方は [README.md](README.md)。
+
+- **Windows 版** (PdfPageSplitter.exe・C# と PDFsharp): この文書が扱う。
+- **Mac 版** (試作・Swift と PDFKit): `mac/` にあり、問題点・手順・仕組みは [mac/DEVELOPMENT.md](mac/DEVELOPMENT.md) に分けてある。分割の規則・画面の文言・起動の仕方・ログの項目は 2 つで揃えてあるので、片方を変えるときは、もう片方も揃えるかを決める。
 
 ## 2. 現在の問題点
 
@@ -45,6 +48,7 @@ tests/PdfPageSplitter.Tests/  分割のテスト (終了コード 0 = 全部通�
 windows/*.ps1                 build / install / check / shots
 assets/icon/                  アイコン (app.ico) を作るスクリプトと元の絵
 docs/images/                  README の画像と、それを作るスクリプト
+mac/                          Mac 版 (mac/DEVELOPMENT.md)
 
 artifacts\                    ビルドの生成物 (git に入れない)
 dist\                         発行物 (PdfPageSplitter.exe 1 個・git に入れない)
@@ -79,4 +83,5 @@ dist\                         発行物 (PdfPageSplitter.exe 1 個・git に入�
 ## 5. 関連ドキュメント
 
 - 使い方: [README.md](README.md)
+- Mac 版: [mac/DEVELOPMENT.md](mac/DEVELOPMENT.md)
 - ライセンス: [LICENSE](LICENSE)・[THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)

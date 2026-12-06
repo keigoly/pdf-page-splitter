@@ -1,0 +1,4 @@
+/* 日本語の環境で Finder・Dock・メニューバーに出す名前。包みのファイル名と Info.plist の名前は英字の "PDF Page Splitter" で、
+   この 2 つが同じときだけ、ここの名前が使われる (ファイル名を変えると、変えた名前がそのまま出る)。 */
+"CFBundleDisplayName" = "PDF ページ分割";
+"CFBundleName" = "PDF ページ分割";
