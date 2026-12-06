@@ -1,0 +1,13 @@
+<Project>
+  <!-- ビルドの生成物はソースの外 (artifacts/) にまとめる。Windows 側で src/ を配り直しても生成物が残る。 -->
+  <PropertyGroup>
+    <ArtifactsPath>$(MSBuildThisFileDirectory)artifacts</ArtifactsPath>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <!-- 対象は .NET 8 だが、新しい実行環境 (10 など) が入っていればそちらで動かす -->
+    <RollForward>LatestMajor</RollForward>
+    <Version>1.2.0</Version>
+  </PropertyGroup>
+</Project>

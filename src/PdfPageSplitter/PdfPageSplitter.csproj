@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- WinForms のダークモード (Application.SetColorMode) は .NET 9 以降の API。評価版の扱いの間は WFO5001 を抑える -->
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <NoWarn>$(NoWarn);WFO5001</NoWarn>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>PdfPageSplitter</AssemblyName>
+    <RootNamespace>PdfPageSplitter</RootNamespace>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationVisualStyles>true</ApplicationVisualStyles>
+    <SatelliteResourceLanguages>ja</SatelliteResourceLanguages>
+    <Product>PDF ページ分割</Product>
+    <AssemblyTitle>PDF ページ分割</AssemblyTitle>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- ウィンドウ・一覧・ドロップの案内で使う。作り方は assets/icon/make_icon.py -->
+    <EmbeddedResource Include="app.ico" LogicalName="PdfPageSplitter.app.ico" />
+    <!-- exe 1 つで配るので、ライセンスの表記は exe の中に持つ (「このアプリについて」で見せる) -->
+    <EmbeddedResource Include="..\..\LICENSE" LogicalName="PdfPageSplitter.LICENSE.txt" />
+    <EmbeddedResource Include="..\..\THIRD-PARTY-NOTICES.txt" LogicalName="PdfPageSplitter.THIRD-PARTY-NOTICES.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\PdfPageSplitter.Core\PdfPageSplitter.Core.csproj" />
+  </ItemGroup>
+</Project>

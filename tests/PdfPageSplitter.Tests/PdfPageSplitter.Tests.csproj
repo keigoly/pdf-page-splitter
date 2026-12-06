@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- 外部のテスト枠組みを使わない実行形式。終了コード 0 = 全部通過。 -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>PdfPageSplitter.Tests</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- ほかの作成ツール (MuPDF・pypdf) が作った実物。作り方は fixtures/README.md -->
+    <None Include="fixtures\**" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\PdfPageSplitter.Core\PdfPageSplitter.Core.csproj" />
+  </ItemGroup>
+</Project>
